@@ -1,0 +1,6 @@
+{
+  "name": "PortDoctor",
+  "description": "Zero-install hardware connection diagnostics tool using WebUSB, WebSerial, and WebHID to inspect connected devices, detect flapping cables or power issues, and export support-ready debug reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

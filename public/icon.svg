@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="108" fill="#090C10"/>
+  <rect x="34" y="34" width="444" height="444" rx="82" fill="#11161E" stroke="#1E2734" stroke-width="10"/>
+  <!-- Outer USB connector silhouette -->
+  <rect x="148" y="136" width="216" height="240" rx="34" stroke="#38BDF8" stroke-width="18" fill="#0C1118"/>
+  <!-- PortDoctor diagnostic pulse waveform -->
+  <path d="M108 262h78l28-64 40 124 34-84 22 24h94" stroke="#34D399" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Pins -->
+  <rect x="196" y="168" width="28" height="16" rx="6" fill="#38BDF8" opacity="0.8"/>
+  <rect x="288" y="168" width="28" height="16" rx="6" fill="#38BDF8" opacity="0.8"/>
+  <circle cx="256" cy="340" r="14" fill="#34D399"/>
+</svg>
