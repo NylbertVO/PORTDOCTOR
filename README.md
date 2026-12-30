@@ -4,7 +4,7 @@ A zero-install, browser-based hardware connection diagnostics workbench built to
 
 > *"Why is connecting specialized hardware to laptops still unreliable and frustrating?"*
 
-**Live Demo:** https://portdoctor.vercel.app/
+**Live Demo:** https://portdoctor.netlify.app/
 
 ---
 
